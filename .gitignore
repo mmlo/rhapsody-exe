@@ -1,0 +1,17 @@
+input/
+private/
+evidence/
+dist*/
+node_modules/
+.venv*/
+.env*
+*.zip
+*.log
+__pycache__/
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.m4a
+*.bin
+/RHAPSODY_EXE_OFFLINE.html
